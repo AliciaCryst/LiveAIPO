@@ -1,92 +1,92 @@
-# AIPO holdings as of 2026-12-23; weight_pct is percentage points
+# AIPO holdings as of 2026-12-24; weight_pct is percentage points
 symbol	company	weight_pct
-GEV	GE Vernova Inc	8.170000
-PWR	Quanta Services Inc	7.780000
-ETN	Eaton Corp PLC	7.420000
-VRT	Vertiv Holdings Co	5.830000
-BE	Bloom Energy Corp	4.920000
-AVGO	Broadcom Inc	4.660000
-GOOGL	Alphabet Inc	3.890000
-NVDA	NVIDIA Corp	3.850000
-CEG	Constellation Energy Corp	3.300000
-CCJ	Cameco Corp	2.970000
+GEV	GE Vernova Inc	8.140000
+PWR	Quanta Services Inc	7.690000
+ETN	Eaton Corp PLC	7.390000
+VRT	Vertiv Holdings Co	5.860000
+BE	Bloom Energy Corp	5.050000
+AVGO	Broadcom Inc	4.680000
+NVDA	NVIDIA Corp	3.930000
+GOOGL	Alphabet Inc	3.790000
+CEG	Constellation Energy Corp	3.240000
+CCJ	Cameco Corp	2.950000
 AMD	Advanced Micro Devices Inc	2.700000
 HUBB	Hubbell Inc	2.120000
 NVT	nVent Electric PLC	1.890000
-CRUSOPP	Crusoe I - IC LLC	1.870000
-D	Dominion Energy Inc	1.800000
-XEL	Xcel Energy Inc	1.680000
-VST	Vistra Corp	1.620000
-GNRC	Generac Holdings Inc	1.400000
+CRUSOPP	Crusoe I - IC LLC	1.820000
+D	Dominion Energy Inc	1.770000
+XEL	Xcel Energy Inc	1.660000
+VST	Vistra Corp	1.580000
+GNRC	Generac Holdings Inc	1.390000
 BWXT	BWX Technologies Inc	1.310000
-PEG	Public Service Enterprise Group Inc	1.200000
+PEG	Public Service Enterprise Group Inc	1.180000
 MTZ	MasTec Inc	1.130000
 INIO	Innio NV	0.980000
-PCG	PG&E Corp	0.970000
-ANT	Anthropic PBC	0.900000
-STRL	Sterling Infrastructure Inc	0.860000
+ANT	Anthropic PBC	0.970000
+PCG	PG&E Corp	0.950000
+STRL	Sterling Infrastructure Inc	0.850000
 FPS	Forgent Power Solutions Inc	0.760000
-VMI	Valmont Industries Inc	0.750000
+VMI	Valmont Industries Inc	0.740000
 NXE	NexGen Energy Ltd	0.730000
-ENS	EnerSys	0.670000
-OKLO	Oklo Inc	0.670000
 MRVL	MARVELL TECHNOLOGY INC	0.660000
-EVRG	Evergy Inc	0.640000
-ITRI	Itron Inc	0.630000
+OKLO	Oklo Inc	0.660000
+ENS	EnerSys	0.650000
+EVRG	Evergy Inc	0.630000
+ITRI	Itron Inc	0.620000
 XE	X-Energy Inc	0.600000
-TLN	Talen Energy Corp	0.530000
+TLN	Talen Energy Corp	0.540000
 EQIX	Equinix Inc	0.520000
-DNN	Denison Mines Corp	0.490000
-DY	Dycom Industries Inc	0.470000
-MYRG	MYR Group Inc	0.470000
-UUUU	Energy Fuels Inc/Canada	0.470000
+UUUU	Energy Fuels Inc/Canada	0.500000
+DNN	Denison Mines Corp	0.480000
+MYRG	MYR Group Inc	0.480000
 ACCV	Accelevation Holdings Corp	0.460000
-AMSC	American Superconductor Corp	0.440000
-UEC	Uranium Energy Corp	0.440000
-FLNC	Fluence Energy Inc	0.430000
-AGX	Argan Inc	0.410000
+DY	Dycom Industries Inc	0.460000
+NWCL	Newcleo PLC	0.450000
+UEC	Uranium Energy Corp	0.450000
+FLNC	Fluence Energy Inc	0.440000
+AMSC	American Superconductor Corp	0.430000
+AGX	Argan Inc	0.420000
 LEU	Centrus Energy Corp	0.410000
-LSCC	Lattice Semiconductor Corp	0.400000
+SMR	NuScale Power Corp	0.400000
 ARM	ARM Holdings PLC	0.390000
-NWCL	Newcleo PLC	0.390000
-SMR	NuScale Power Corp	0.390000
+NRGV	Energy Vault Holdings Inc	0.390000
 DLR	Digital Realty Trust Inc	0.380000
-NRGV	Energy Vault Holdings Inc	0.380000
+LSCC	Lattice Semiconductor Corp	0.380000
+PSIX	Power Solutions International Inc	0.380000
 CBRS	Cerebras Systems Inc	0.370000
 ALAB	Astera Labs Inc	0.360000
-ISOU	IsoEnergy Ltd	0.360000
+EOSE	Eos Energy Enterprises Inc	0.360000
+NNE	NANO Nuclear Energy Inc	0.360000
 SHLS	Shoals Technologies Group Inc	0.360000
+CRWV	CoreWeave Inc	0.350000
+ISOU	IsoEnergy Ltd	0.350000
 PLPC	Preformed Line Products Co	0.350000
-PSIX	Power Solutions International Inc	0.350000
-CRWV	CoreWeave Inc	0.330000
-EOSE	Eos Energy Enterprises Inc	0.330000
-NNE	NANO Nuclear Energy Inc	0.330000
+URG	Ur-Energy Inc	0.330000
 NBIS	Nebius Group NV	0.320000
-URG	Ur-Energy Inc	0.320000
-SHAZ	SharonAI Holdings Inc	0.310000
-PNW	Pinnacle West Capital Corp	0.300000
-BRUN	Boost Run Inc	0.290000
-FCEL	FuelCell Energy Inc	0.280000
+SHAZ	SharonAI Holdings Inc	0.320000
+BRUN	Boost Run Inc	0.310000
+PNW	Pinnacle West Capital Corp	0.290000
+HIVE	Hive Digital Technologies Ltd	0.280000
 DOCN	DigitalOcean Holdings Inc	0.270000
-HIVE	Hive Digital Technologies Ltd	0.270000
+FCEL	FuelCell Energy Inc	0.270000
 CSQR	Csquare Inc	0.260000
+GDS	GDS Holdings Ltd	0.260000
 DGXX	Digi Power X Inc	0.250000
-GDS	GDS Holdings Ltd	0.250000
+KEEL	Keel Infrastructure Corp	0.250000
+RIOT	Riot Platforms Inc	0.250000
 VNET	Vnet Group Inc	0.250000
 WYFI	Whitefiber Inc	0.250000
-KEEL	Keel Infrastructure Corp	0.240000
-RIOT	Riot Platforms Inc	0.240000
+MWH	Solv Energy Inc	0.240000
 BTBT	Bit Digital Inc	0.230000
 CIFR	Cipher Digital Inc	0.230000
 CLSK	Cleanspark Inc	0.230000
 HUT	HUT 8 CORP	0.230000
 IREN	IREN Ltd	0.230000
-MWH	Solv Energy Inc	0.230000
-AI	C3.ai Inc	0.220000
+WULF	Terawulf Inc	0.230000
+APLD	Applied Digital Corp	0.220000
 CORZ	Core Scientific Inc	0.220000
-WULF	Terawulf Inc	0.220000
-APLD	Applied Digital Corp	0.210000
+AI	C3.ai Inc	0.210000
 MARA	MARA Holdings Inc	0.210000
 BTDR	Bitdeer Technologies Group	0.200000
 POR	Portland General Electric Co	0.200000
-TXNM	TXNM Energy Inc	0.180000
+TXNM	TXNM Energy Inc	0.170000
